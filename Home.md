@@ -41,3 +41,5 @@ Welcome to the glowing-octo-shame-arma2 wiki!
 * медленно создаются и долго идут до точки боты
 * с дополнением ace не работает бессмертие
 * нужно полностью переписать меню покупки
+
+Скачать [Chernarus](https://yadi.sk/d/7_PcHk9YvcPUn)
