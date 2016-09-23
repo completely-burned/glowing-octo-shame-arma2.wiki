@@ -42,4 +42,5 @@ Welcome to the glowing-octo-shame-arma2 wiki!
 * с дополнением ace не работает бессмертие
 * нужно полностью переписать меню покупки
 
-Скачать [Chernarus Последняя версия 0.0.1.1](https://yadi.sk/d/7_PcHk9YvcPUn)
+Скачать
+[Chernarus Последняя версия 0.0.1.1](https://yadi.sk/d/7_PcHk9YvcPUn)
